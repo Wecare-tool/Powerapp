@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{644557a7-65bc-4203-812f-87053187b76e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{d1995f93-1318-48e6-830e-3eff30c21a96}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{d6dd8e81-f2a6-4df2-8826-fa7146829d35}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{d5e292c5-d216-4dbb-a7e7-9d682bf51c66}">
+                        <labels>
+                          <label description="EventTaskType Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_eventtasktypename" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_eventtasktypename" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6754c5ec-1cd8-47ed-a569-298581db0d30}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1ff01269-3b1c-43e6-8b28-b624ab0bb13c}">
+                        <labels>
+                          <label description="Event Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_eventtype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_eventtype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{285c4b60-4675-4551-b67d-690c5af28b3b}">
+                        <labels>
+                          <label description="Task Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_tasktype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_tasktype" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

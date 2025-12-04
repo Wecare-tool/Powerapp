@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{d3bd60fd-80c7-4ea4-97a2-d250479ff451}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{95eaaf15-95bf-4669-ad97-4a02ee1f7832}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{335b126f-2df1-4be3-b40e-b0554a6315da}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{00fa30d4-c6f6-4429-a10e-19fc1110387b}">
+                        <labels>
+                          <label description="Mapping Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_mappingname" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_mappingname" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{58550551-4e5d-4b05-9d36-3a92a0d5d99b}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{97563c57-51b3-4189-b3c8-5b83a095c2a0}">
+                        <labels>
+                          <label description="Task Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_tasktype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_tasktype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4deaf435-772d-45bb-b54e-85eb9a4e2a80}">
+                        <labels>
+                          <label description="Attribute" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_attribute" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_attribute" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

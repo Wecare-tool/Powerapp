@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{6d2b4c39-ed35-40da-8dc8-cf23beed42e9}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{b9bd3a41-eb35-4fe5-a7ab-8dc94f6323f1}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{90ce7821-6a19-461c-962d-2230ae7c74d6}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{03d2594a-5a19-47e5-9ec8-6627912e5622}">
+                        <labels>
+                          <label description="Action Instance Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_actioninstancename" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_actioninstancename" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ce15eac3-8cf7-446c-9001-1fb90d14243d}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{af8e3f9d-2ec9-4632-b751-d9a13bdd96ec}">
+                        <labels>
+                          <label description="Task Instance" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_taskinstance" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_taskinstance" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{50d755ed-700b-4f64-96f6-8efb066bff48}">
+                        <labels>
+                          <label description="Action Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_actiontype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_actiontype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{df4ee0a4-7d65-4ed6-bec9-d03702a3a7ef}">
+                        <labels>
+                          <label description="Performed By" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_performedby" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="crac3_performedby" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e88ebd42-c2f8-4450-ba1d-29b0189a0d39}">
+                        <labels>
+                          <label description="Action Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_actiondate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_actiondate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0b3692fb-bfab-416f-9b1f-8c1f4d22e69e}">
+                        <labels>
+                          <label description="Notes" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_notes" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="crac3_notes" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

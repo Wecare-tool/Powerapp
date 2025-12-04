@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{d0dbb58b-4dfe-4cc2-a3fd-db4c5b47d5e1}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{f059c6d3-fdb7-447c-9c54-84936235b581}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{3cea14d7-dee6-4d81-98ba-82025e17c209}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{e3fdb47e-e372-493c-a260-56972541da9a}">
+                        <labels>
+                          <label description="Project Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_projectname" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_projectname" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e9a7f0c0-84f0-4b25-aa9e-ebbe0a8ef3c9}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4c54b080-819c-4c42-baaa-c6650a5c44c4}">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_description" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="crac3_description" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8614c63a-a742-4bd2-87a4-2f7891c2e726}">
+                        <labels>
+                          <label description="Start Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_startdate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_startdate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{087b9ccc-4b89-4688-a0bc-0b14747d9db0}">
+                        <labels>
+                          <label description="End Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_enddate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_enddate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{41b113d1-af5f-4cc7-bc5e-a88c7dcf617e}">
+                        <labels>
+                          <label description="Is Active" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_isactive" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_isactive" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

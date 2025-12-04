@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{49bc6843-7066-4eb0-a0f4-0ae4d9fc2f58}</savedqueryid>
+    <layoutxml>
+      <grid name="crac3_eventxtasktypes" jump="crac3_eventtasktypename" select="1" icon="1" preview="1">
+        <row name="crac3_eventxtasktype" id="crac3_eventxtasktypeid">
+          <cell name="crac3_eventtasktypename" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="crac3_eventxtasktype">
+          <attribute name="crac3_eventxtasktypeid" />
+          <attribute name="crac3_eventtasktypename" />
+          <attribute name="createdon" />
+          <order attribute="crac3_eventtasktypename" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Event x Task Type Associated View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

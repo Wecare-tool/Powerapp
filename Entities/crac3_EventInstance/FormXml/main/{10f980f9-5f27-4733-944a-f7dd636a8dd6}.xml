@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{10f980f9-5f27-4733-944a-f7dd636a8dd6}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{61981087-69bd-433a-b1e4-f9abc34f19ba}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{3d2fc0b5-a7b0-4b30-99e6-d2a68aabb735}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7d067d54-249d-4f96-a456-4fafedd422d2}">
+                        <labels>
+                          <label description="Event Instance Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_eventinstancename" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_eventinstancename" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{af9f024a-6560-4c1b-9366-5eb2d5306ab8}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{52c23d4d-be37-441f-87d9-cafd899f349d}">
+                        <labels>
+                          <label description="Task Instance" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_taskinstance" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_taskinstance" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1f604310-6acb-4de4-a03e-a3f39a94f621}">
+                        <labels>
+                          <label description="Event Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_eventtype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_eventtype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f3cf6e0a-5709-4d6b-aa0f-5cd4a6d37425}">
+                        <labels>
+                          <label description="Event Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_eventdate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_eventdate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e23d1577-91e3-4f6b-81c5-01ac756c22d1}">
+                        <labels>
+                          <label description="Details" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_details" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="crac3_details" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

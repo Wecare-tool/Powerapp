@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{6354c3dd-17c8-476f-bc3c-ae6ec24716c7}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="crac3_dependencyname" select="1" icon="1" preview="1">
+        <row name="result" id="crac3_taskdependencyid">
+          <cell name="crac3_dependencyname" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="crac3_taskdependency">
+          <attribute name="crac3_taskdependencyid" />
+          <attribute name="crac3_dependencyname" />
+          <attribute name="createdon" />
+          <order attribute="crac3_dependencyname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Task Dependencies" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{de234af5-71ac-4567-bac9-b07dfba563f0}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{c409f486-454b-406d-b90a-961a5b8d6d17}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{ba48fd01-c221-4cd8-bbba-5b4e198d692f}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{939fa69a-90a0-4294-a73f-15469df1b0be}">
+                        <labels>
+                          <label description="Task Instance Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_taskinstancename" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_taskinstancename" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{62b99383-0528-45fe-9d8e-b2b614d1e049}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7dc5646c-dd35-46c4-a860-d545853b488d}">
+                        <labels>
+                          <label description="Project" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_project" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_project" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f8e59704-62f5-425d-be0a-ace691072f0a}">
+                        <labels>
+                          <label description="Task Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_tasktype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_tasktype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{de40d05d-f866-4a7b-bcd3-8c3669a546de}">
+                        <labels>
+                          <label description="Assigned To" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_assignedto" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="crac3_assignedto" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a8ec91b0-f5eb-4028-bb06-8c9c8ac61259}">
+                        <labels>
+                          <label description="Status" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_status" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="crac3_status" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4e4417a7-9193-45b7-85a9-f0020cf42b51}">
+                        <labels>
+                          <label description="Start Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_startdate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_startdate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2916630a-0201-4844-b3b4-3f21e9218592}">
+                        <labels>
+                          <label description="Due Date" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_duedate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="crac3_duedate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d9f1eb04-85bb-4832-85c6-8f9e5431ef71}">
+                        <labels>
+                          <label description="Progress Percentage" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_progresspercentage" classid="{c6d124ca-7eda-4a60-aea9-7fb8d318b68f}" datafieldname="crac3_progresspercentage" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

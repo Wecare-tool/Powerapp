@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{2e7e2628-86fb-483a-a017-9a378a8c03b5}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="crac3_taskinstancename" select="1" icon="1" preview="1">
+        <row name="result" id="crac3_taskinstanceid">
+          <cell name="crac3_taskinstancename" width="300" />
+          <cell name="crac3_project" width="150" />
+          <cell name="crac3_tasktype" width="150" />
+          <cell name="crac3_assignedto" width="150" />
+          <cell name="crac3_status" width="150" />
+          <cell name="crac3_startdate" width="150" />
+          <cell name="crac3_duedate" width="150" />
+          <cell name="crac3_progresspercentage" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="crac3_taskinstance">
+          <attribute name="crac3_taskinstanceid" />
+          <attribute name="crac3_taskinstancename" />
+          <attribute name="createdon" />
+          <order attribute="crac3_taskinstancename" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="crac3_project" />
+          <attribute name="crac3_tasktype" />
+          <attribute name="crac3_assignedto" />
+          <attribute name="crac3_status" />
+          <attribute name="crac3_startdate" />
+          <attribute name="crac3_duedate" />
+          <attribute name="crac3_progresspercentage" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Task Instances" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

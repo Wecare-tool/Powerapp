@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{6d497111-bb30-445d-9e96-8546b3644d56}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{262ed16e-2751-4e35-ba87-a49ff9d7e870}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{8add4778-0a45-427f-91c5-49a48e3e71f8}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{a34d7bbf-618d-4fc7-9170-92be06a8601a}">
+                        <labels>
+                          <label description="Dependency Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_dependencyname" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_dependencyname" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ee9130c8-c994-49b8-bdb9-4f75d3e9a797}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5b2cd866-ba0b-4611-a8cd-cdb24aec93ed}">
+                        <labels>
+                          <label description="Predecessor Task" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_predecessortask" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_predecessortask" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c17ffeb9-e8b3-424c-9d74-48a09aa60279}">
+                        <labels>
+                          <label description="Successor Task" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_successortask" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="crac3_successortask" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{315a54ee-2f0f-451e-91ff-8d39d5da5b0b}">
+                        <labels>
+                          <label description="Dependency Type" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_dependencytype" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="crac3_dependencytype" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

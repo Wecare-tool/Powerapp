@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b4f4eaaa-0f0b-4550-8333-8512b1c432cc}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{7e1753cc-c975-4408-9007-0de12f3b4dbd}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{b96adec3-46e3-4823-8d59-939dd89b1ac4}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{40371acd-3021-4c96-8a61-330d3dc66c3e}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="crac3_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fbd02fb8-924d-4252-b296-bb4989d181bf}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{52761288-33e2-4a1d-8381-8dbf851b8600}">
+                        <labels>
+                          <label description="External user feedback" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_externaluserfeedback" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_externaluserfeedback" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{17e46e9c-dbc9-416a-ab54-77bea66a4054}">
+                        <labels>
+                          <label description="Internal user feedback" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_internaluserfeedback" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_internaluserfeedback" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d725b08f-421a-4108-84ce-12b762f000f1}">
+                        <labels>
+                          <label description="KPI &amp; Issue" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_kpiissue" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_kpiissue" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0d2d0bed-34a3-4980-8e4c-80b13eb3689e}">
+                        <labels>
+                          <label description="Process daily operation" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_processdailyoperation" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_processdailyoperation" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d710d367-56a0-41e3-af1e-1371313bf305}">
+                        <labels>
+                          <label description="Recommendation system" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_recommendationsystem" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="crac3_recommendationsystem" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5210d9d5-e029-4ce1-85ff-d32595291c62}">
+                        <labels>
+                          <label description="Note" languagecode="1033" />
+                        </labels>
+                        <control id="crac3_note" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="crac3_note" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

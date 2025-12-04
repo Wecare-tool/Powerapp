@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{c6afb0c6-423f-4f56-9455-ddf7fd856125}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="crac3_name" select="1" icon="1" preview="1">
+        <row name="result" id="crac3_eventsourceid">
+          <cell name="crac3_name" width="300" />
+          <cell name="crac3_externaluserfeedback" width="150" />
+          <cell name="crac3_internaluserfeedback" width="150" />
+          <cell name="crac3_kpiissue" width="150" />
+          <cell name="crac3_processdailyoperation" width="150" />
+          <cell name="crac3_recommendationsystem" width="150" />
+          <cell name="crac3_note" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="crac3_eventsource">
+          <attribute name="crac3_eventsourceid" />
+          <attribute name="crac3_name" />
+          <attribute name="createdon" />
+          <order attribute="crac3_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="crac3_externaluserfeedback" />
+          <attribute name="crac3_internaluserfeedback" />
+          <attribute name="crac3_kpiissue" />
+          <attribute name="crac3_processdailyoperation" />
+          <attribute name="crac3_recommendationsystem" />
+          <attribute name="crac3_note" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Event Sources" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
